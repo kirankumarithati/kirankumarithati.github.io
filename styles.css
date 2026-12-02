@@ -2112,3 +2112,15 @@ ul {
     flex-direction: column;
   }
 }
+#my-work a {
+  color: #38bdf8;
+  text-decoration: underline;
+  pointer-events: auto;
+  position: relative;
+  z-index: 5;
+  cursor: pointer;
+}
+
+#my-work a:hover {
+  color: #7dd3fc;
+}
